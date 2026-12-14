@@ -1,0 +1,16 @@
+# Core pipeline
+requests>=2.31
+numpy>=1.24
+matplotlib>=3.7
+
+# Application
+streamlit>=1.30
+plotly>=5.17
+
+# Testing
+pytest>=7.4
+
+# Note
+# pandas is not required: the machine used to build this project applies an
+# application-control policy that blocks the compiled pandas extensions, so
+# every stage uses the standard library, NumPy or Plotly instead.
