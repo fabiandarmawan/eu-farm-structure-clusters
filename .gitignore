@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Streamlit and Jupyter caches
+.streamlit/
+.ipynb_checkpoints/
+
+# Note
+# Raw data (data/raw), processed data (data/processed) and outputs are
+# committed on purpose: they are the evidence that the pipeline ran, and every
+# file is reproducible with "python -m src.run_all".
