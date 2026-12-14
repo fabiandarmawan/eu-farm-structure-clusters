@@ -13,6 +13,14 @@ to those groups? Farm structure is measured with holdings, utilised
 agricultural area, standard output, family-farm share, large-farm share and
 livestock density.
 
+## AI assistance
+
+This is a student portfolio project. The code, documentation and analysis were
+generated with AI assistance (the Hermes agent using models via OpenRouter, plus
+an AI chat assistant for review). The author ran the app, reviewed the outputs
+and decisions, and is responsible for the published content. Results are
+descriptive and have not been independently validated; see Limitations.
+
 ## Data sources
 
 * Eurostat `ef_m_farmleg` (DOI 10.2908/EF_M_FARMLEG), Farm Structure Survey,
@@ -73,13 +81,15 @@ an existing raw file for the same access date.
   | 5 | 7 | 42.4 | 78.5 | 42.5 |
   | 6 | 25 | 5.6 | 96.8 | 4.9 |
 
-* Hungary: mean farm size 20.23 ha, family-farm share 95.94 percent,
-  large-farm share 4.74 percent. Budapest is alone in cluster 6; Pest,
-  Közép-Dunántúl and Észak-Magyarország fall in cluster 1; the remaining four
-  regions in cluster 2.
-* France: mean farm size 66.32 ha, family-farm share 63.01 percent,
-  large-farm share 41.93 percent. All metropolitan regions except Corse fall
-  into cluster 4; Corse falls into cluster 1; the five overseas regions form
+* Hungary (unweighted mean of its 8 regional values, not a national average;
+  see `NOTES_HUNGARY_FRANCE.md`): farm size 20.23 ha, family-farm share
+  95.94 percent, large-farm share 4.74 percent. Budapest is alone in cluster 6;
+  Pest, Közép-Dunántúl and Észak-Magyarország fall in cluster 1; the remaining
+  four regions in cluster 2.
+* France (unweighted mean of its 27 regional values, including 5 overseas
+  regions): farm size 66.32 ha, family-farm share 63.01 percent, large-farm
+  share 41.93 percent. All metropolitan regions except Corse fall into
+  cluster 4; Corse falls into cluster 1; the five overseas regions form
   cluster 6.
 
 Charts: `outputs/cluster_diagnostics_v1.png` (elbow and silhouette) and
@@ -115,6 +125,10 @@ tests/test_pipeline.py     ten schema and consistency tests
   are excluded and listed.
 * Family farms and large farms are approximations based on the legal-form and
   standard-output classes that this table publishes.
+* Country figures for Hungary and France are unweighted means of regional
+  values, not farm-weighted national averages.
+* k-means and Ward clustering are custom implementations (the build machine
+  blocked scikit-learn and scipy); they were validated only on synthetic data.
 * Clustering is descriptive. It does not establish a statistical typology and
   says nothing about causality; the silhouette value of 0.2985 indicates
   moderate separation only.
@@ -128,3 +142,8 @@ tests/test_pipeline.py     ten schema and consistency tests
 * Tests: `python -m pytest -q` (10 tests).
 * The application was verified in a headless browser: all four tabs render
   without exceptions.
+
+## License
+
+MIT License; see `LICENSE`. Eurostat data remain subject to Eurostat's own
+reuse conditions.
