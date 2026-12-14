@@ -13,14 +13,6 @@ to those groups? Farm structure is measured with holdings, utilised
 agricultural area, standard output, family-farm share, large-farm share and
 livestock density.
 
-## AI assistance
-
-This is a student portfolio project. The code, documentation and analysis were
-generated with AI assistance (the Hermes agent using models via OpenRouter, plus
-an AI chat assistant for review). The author ran the app, reviewed the outputs
-and decisions, and is responsible for the published content. Results are
-descriptive and have not been independently validated; see Limitations.
-
 ## Data sources
 
 * Eurostat `ef_m_farmleg` (DOI 10.2908/EF_M_FARMLEG), Farm Structure Survey,
