@@ -1,0 +1,75 @@
+{
+ "feature_year": "2020",
+ "n_regions": 239,
+ "n_features": 8,
+ "features": [
+  "z_log10_n_farms",
+  "z_log10_uaa_ha",
+  "z_log10_so_eur",
+  "z_log10_avg_farm_size_ha",
+  "z_log10_so_per_ha_eur",
+  "z_log1p_lsu_per_ha",
+  "z_family_farm_share_pct",
+  "z_large_farm_share_pct"
+ ],
+ "k_selected": 6,
+ "selection_rule": "highest mean silhouette score in k = 2..10",
+ "silhouette_at_k": 0.298507,
+ "inertia_at_k": 684.506058,
+ "adjusted_rand_kmeans_vs_ward": 0.620614,
+ "cluster_sizes": {
+  "1": 72,
+  "2": 73,
+  "3": 36,
+  "4": 26,
+  "5": 7,
+  "6": 25
+ },
+ "diagnostics": [
+  {
+   "k": 2,
+   "inertia": 1429.964817,
+   "silhouette": 0.249038
+  },
+  {
+   "k": 3,
+   "inertia": 1152.39742,
+   "silhouette": 0.240652
+  },
+  {
+   "k": 4,
+   "inertia": 952.896679,
+   "silhouette": 0.263064
+  },
+  {
+   "k": 5,
+   "inertia": 785.220897,
+   "silhouette": 0.282402
+  },
+  {
+   "k": 6,
+   "inertia": 684.506058,
+   "silhouette": 0.298507
+  },
+  {
+   "k": 7,
+   "inertia": 618.529201,
+   "silhouette": 0.284064
+  },
+  {
+   "k": 8,
+   "inertia": 566.248707,
+   "silhouette": 0.254311
+  },
+  {
+   "k": 9,
+   "inertia": 523.179026,
+   "silhouette": 0.24699
+  },
+  {
+   "k": 10,
+   "inertia": 481.489186,
+   "silhouette": 0.25031
+  }
+ ]
+}

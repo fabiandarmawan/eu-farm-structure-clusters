@@ -1,0 +1,240 @@
+geo,region_name,country_code,country_name,time,cluster_kmeans,cluster_hierarchical,distance_to_centroid
+AT11,Burgenland,AT,Austria,2020,1,1,1.0329
+AT12,Niederösterreich,AT,Austria,2020,2,2,1.2928
+AT13,Wien,AT,Austria,2020,5,3,2.5662
+AT21,Kärnten,AT,Austria,2020,1,4,1.2876
+AT22,Steiermark,AT,Austria,2020,2,4,1.6078
+AT31,Oberösterreich,AT,Austria,2020,2,4,1.7741
+AT32,Salzburg,AT,Austria,2020,1,4,1.2707
+AT33,Tirol,AT,Austria,2020,1,4,1.2613
+AT34,Vorarlberg,AT,Austria,2020,1,3,1.7812
+BE10,Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest,BE,Belgium,2020,5,3,2.8824
+BE21,Prov. Antwerpen,BE,Belgium,2020,3,5,2.9555
+BE22,Prov. Limburg (BE),BE,Belgium,2020,3,5,1.7067
+BE23,Prov. Oost-Vlaanderen,BE,Belgium,2020,3,5,1.1943
+BE24,Prov. Vlaams-Brabant,BE,Belgium,2020,3,1,1.9621
+BE25,Prov. West-Vlaanderen,BE,Belgium,2020,3,5,2.3226
+BE31,Prov. Brabant wallon,BE,Belgium,2020,5,1,2.5745
+BE32,Prov. Hainaut,BE,Belgium,2020,3,1,1.5716
+BE33,Prov. Liège,BE,Belgium,2020,3,1,1.583
+BE34,Prov. Luxembourg (BE),BE,Belgium,2020,3,1,2.0451
+BE35,Prov. Namur,BE,Belgium,2020,3,1,1.9937
+BG31,Severozapaden,BG,Bulgaria,2020,1,1,1.6854
+BG32,Severen tsentralen,BG,Bulgaria,2020,1,1,1.4009
+BG33,Severoiztochen,BG,Bulgaria,2020,1,1,1.4677
+BG34,Yugoiztochen,BG,Bulgaria,2020,1,1,1.4735
+BG41,Yugozapaden,BG,Bulgaria,2020,1,1,2.0602
+BG42,Yuzhen tsentralen,BG,Bulgaria,2020,2,2,1.3122
+CY00,Kýpros,CY,Cyprus,2020,6,4,1.8895
+CZ02,Střední Čechy,CZ,Czechia,2020,1,1,1.4105
+CZ03,Jihozápad,CZ,Czechia,2020,1,1,1.4074
+CZ04,Severozápad,CZ,Czechia,2020,1,1,1.6603
+CZ05,Severovýchod,CZ,Czechia,2020,1,1,1.1962
+CZ06,Jihovýchod,CZ,Czechia,2020,1,1,1.324
+CZ07,Střední Morava,CZ,Czechia,2020,1,1,1.0893
+CZ08,Moravskoslezsko,CZ,Czechia,2020,1,1,1.3293
+DE11,Stuttgart,DE,Germany,2020,1,1,1.7043
+DE12,Karlsruhe,DE,Germany,2020,1,1,0.7898
+DE13,Freiburg,DE,Germany,2020,1,4,1.1091
+DE14,Tübingen,DE,Germany,2020,1,1,1.5436
+DE21,Oberbayern,DE,Germany,2020,2,1,1.8937
+DE22,Niederbayern,DE,Germany,2020,3,1,1.8115
+DE23,Oberpfalz,DE,Germany,2020,1,1,1.3759
+DE24,Oberfranken,DE,Germany,2020,1,1,0.559
+DE25,Mittelfranken,DE,Germany,2020,1,1,1.1874
+DE26,Unterfranken,DE,Germany,2020,1,1,0.5974
+DE27,Schwaben,DE,Germany,2020,3,1,1.7771
+DE30,Berlin,DE,Germany,2020,5,3,2.6785
+DE40,Brandenburg,DE,Germany,2020,4,6,1.5287
+DE50,Bremen,DE,Germany,2020,5,3,1.7708
+DE60,Hamburg,DE,Germany,2020,5,3,2.0381
+DE71,Darmstadt,DE,Germany,2020,1,1,0.8862
+DE72,Gießen,DE,Germany,2020,1,1,0.676
+DE73,Kassel,DE,Germany,2020,1,1,0.6215
+DE80,Mecklenburg-Vorpommern,DE,Germany,2020,4,6,1.3469
+DE91,Braunschweig,DE,Germany,2020,1,1,1.6479
+DE92,Hannover,DE,Germany,2020,3,1,1.8325
+DE93,Lüneburg,DE,Germany,2020,3,1,1.7609
+DE94,Weser-Ems,DE,Germany,2020,3,5,1.8729
+DEA1,Düsseldorf,DE,Germany,2020,3,5,0.8136
+DEA2,Köln,DE,Germany,2020,1,1,1.4619
+DEA3,Münster,DE,Germany,2020,3,5,1.0693
+DEA4,Detmold,DE,Germany,2020,3,1,1.29
+DEA5,Arnsberg,DE,Germany,2020,1,1,1.5934
+DEB1,Koblenz,DE,Germany,2020,1,1,0.4747
+DEB2,Trier,DE,Germany,2020,1,1,0.9468
+DEB3,Rheinhessen-Pfalz,DE,Germany,2020,4,6,2.4531
+DEC0,Saarland,DE,Germany,2020,1,3,2.1612
+DED2,Dresden,DE,Germany,2020,1,1,1.6014
+DED4,Chemnitz,DE,Germany,2020,1,1,1.3208
+DED5,Leipzig,DE,Germany,2020,1,1,2.2926
+DEE0,Sachsen-Anhalt,DE,Germany,2020,4,6,1.3254
+DEF0,Schleswig-Holstein,DE,Germany,2020,3,1,2.0408
+DEG0,Thüringen,DE,Germany,2020,4,6,1.8633
+DK01,Hovedstaden,DK,Denmark,2020,1,1,1.5459
+DK02,Sjælland,DK,Denmark,2020,1,1,1.2958
+DK03,Syddanmark,DK,Denmark,2020,3,1,1.6836
+DK04,Midtjylland,DK,Denmark,2020,3,1,1.7963
+DK05,Nordjylland,DK,Denmark,2020,3,1,1.567
+EE00,Eesti,EE,Estonia,2020,1,1,2.1775
+EL30,Attiki,EL,Greece,2020,6,4,0.9556
+EL41,Voreio Aigaio,EL,Greece,2020,6,4,1.7982
+EL42,Notio Aigaio,EL,Greece,2020,6,4,1.3
+EL43,Kriti,EL,Greece,2020,2,2,1.3211
+EL51,"Anatoliki Makedonia, Thraki",EL,Greece,2020,2,2,1.2014
+EL52,Kentriki Makedonia,EL,Greece,2020,2,2,0.7051
+EL53,Dytiki Makedonia,EL,Greece,2020,1,4,1.7629
+EL54,Ipeiros,EL,Greece,2020,6,4,2.4555
+EL61,Thessalia,EL,Greece,2020,2,2,1.0384
+EL62,Ionia Nisia,EL,Greece,2020,6,4,1.6794
+EL63,Dytiki Elláda,EL,Greece,2020,2,2,1.8251
+EL64,Sterea Elláda,EL,Greece,2020,2,2,1.5287
+EL65,Peloponnisos,EL,Greece,2020,2,2,1.662
+ES11,Galicia,ES,Spain,2020,2,2,2.1472
+ES12,Principado de Asturias,ES,Spain,2020,1,4,1.3547
+ES13,Cantabria,ES,Spain,2020,1,4,1.039
+ES21,País Vasco,ES,Spain,2020,1,4,1.4546
+ES22,Comunidad Foral de Navarra,ES,Spain,2020,1,1,0.9652
+ES23,La Rioja,ES,Spain,2020,1,4,1.26
+ES24,Aragón,ES,Spain,2020,2,2,1.897
+ES30,Comunidad de Madrid,ES,Spain,2020,1,1,1.5636
+ES41,Castilla y León,ES,Spain,2020,2,2,2.4816
+ES42,Castilla-La Mancha,ES,Spain,2020,2,2,2.0511
+ES43,Extremadura,ES,Spain,2020,2,2,1.8153
+ES51,Cataluña,ES,Spain,2020,3,2,2.8319
+ES52,Comunitat Valenciana,ES,Spain,2020,2,2,1.4699
+ES53,Illes Balears,ES,Spain,2020,1,4,1.397
+ES61,Andalucía,ES,Spain,2020,2,2,2.3462
+ES62,Región de Murcia,ES,Spain,2020,3,2,2.2125
+ES70,Canarias,ES,Spain,2020,6,4,2.1303
+FI19,Länsi-Suomi,FI,Finland,2020,1,1,1.2261
+FI1B,Helsinki-Uusimaa,FI,Finland,2020,1,1,1.5711
+FI1C,Etelä-Suomi,FI,Finland,2020,1,1,0.9112
+FI1D,Pohjois- ja Itä-Suomi,FI,Finland,2020,1,1,1.052
+FI20,Åland,FI,Finland,2020,5,3,1.8147
+FR10,Ile de France,FR,France,2020,4,6,2.3876
+FRB0,Centre — Val de Loire,FR,France,2020,4,6,1.2662
+FRC1,Bourgogne,FR,France,2020,4,6,0.9294
+FRC2,Franche-Comté,FR,France,2020,4,6,1.3542
+FRD1,Basse-Normandie,FR,France,2020,4,6,0.865
+FRD2,Haute-Normandie,FR,France,2020,4,6,1.0117
+FRE1,Nord-Pas de Calais,FR,France,2020,4,6,1.0806
+FRE2,Picardie,FR,France,2020,4,6,1.578
+FRF1,Alsace,FR,France,2020,4,6,1.5531
+FRF2,Champagne-Ardenne,FR,France,2020,4,6,1.1287
+FRF3,Lorraine,FR,France,2020,4,6,1.0802
+FRG0,Pays de la Loire,FR,France,2020,4,6,2.1297
+FRH0,Bretagne,FR,France,2020,4,6,3.0766
+FRI1,Aquitaine,FR,France,2020,4,6,1.4574
+FRI2,Limousin,FR,France,2020,4,6,1.6379
+FRI3,Poitou-Charentes,FR,France,2020,4,6,0.7738
+FRJ1,Languedoc-Roussillon,FR,France,2020,4,6,1.9119
+FRJ2,Midi-Pyrénées,FR,France,2020,4,6,1.6531
+FRK1,Auvergne,FR,France,2020,4,6,1.3987
+FRK2,Rhône-Alpes,FR,France,2020,4,6,1.2381
+FRL0,Provence-Alpes-Côte d’Azur,FR,France,2020,4,6,1.5909
+FRM0,Corse,FR,France,2020,1,1,1.0144
+FRY1,Guadeloupe,FR,France,2020,6,4,0.5934
+FRY2,Martinique,FR,France,2020,6,4,1.7759
+FRY3,Guyane,FR,France,2020,6,4,1.1389
+FRY4,La Réunion,FR,France,2020,6,4,1.5972
+FRY5,Mayotte,FR,France,2020,6,4,2.6696
+HR02,Panonska Hrvatska,HR,Croatia,2020,2,2,0.5203
+HR03,Jadranska Hrvatska,HR,Croatia,2020,2,4,2.0044
+HR05,Grad Zagreb,HR,Croatia,2020,6,3,2.7534
+HR06,Sjeverna Hrvatska,HR,Croatia,2020,2,2,1.5876
+HU11,Budapest,HU,Hungary,2020,6,3,2.6903
+HU12,Pest,HU,Hungary,2020,1,4,1.4213
+HU21,Közép-Dunántúl,HU,Hungary,2020,1,2,1.2978
+HU22,Nyugat-Dunántúl,HU,Hungary,2020,2,2,1.2448
+HU23,Dél-Dunántúl,HU,Hungary,2020,2,2,1.2245
+HU31,Észak-Magyarország,HU,Hungary,2020,1,2,1.6301
+HU32,Észak-Alföld,HU,Hungary,2020,2,2,0.6139
+HU33,Dél-Alföld,HU,Hungary,2020,2,2,0.7516
+IE04,Northern and Western,IE,Ireland,2020,2,2,1.4839
+IE05,Southern,IE,Ireland,2020,2,2,2.1271
+IE06,Eastern and Midland,IE,Ireland,2020,2,2,1.8698
+ITC1,Piemonte,IT,Italy,2020,2,2,1.6683
+ITC2,Valle d’Aosta/Vallée d’Aoste,IT,Italy,2020,1,3,2.5946
+ITC3,Liguria,IT,Italy,2020,6,4,1.772
+ITC4,Lombardia,IT,Italy,2020,3,2,2.8168
+ITF1,Abruzzo,IT,Italy,2020,2,2,1.2005
+ITF2,Molise,IT,Italy,2020,6,4,1.6861
+ITF3,Campania,IT,Italy,2020,2,2,1.5387
+ITF4,Puglia,IT,Italy,2020,2,2,1.6539
+ITF5,Basilicata,IT,Italy,2020,2,2,1.0959
+ITF6,Calabria,IT,Italy,2020,2,2,1.4576
+ITG1,Sicilia,IT,Italy,2020,2,2,1.316
+ITG2,Sardegna,IT,Italy,2020,2,2,0.9812
+ITH1,Provincia Autonoma di Bolzano/Bozen,IT,Italy,2020,6,4,1.5585
+ITH2,Provincia Autonoma di Trento,IT,Italy,2020,6,4,1.106
+ITH3,Veneto,IT,Italy,2020,2,2,2.7092
+ITH4,Friuli-Venezia Giulia,IT,Italy,2020,2,2,2.0404
+ITH5,Emilia-Romagna,IT,Italy,2020,2,2,2.1906
+ITI1,Toscana,IT,Italy,2020,2,2,1.2031
+ITI2,Umbria,IT,Italy,2020,2,2,1.313
+ITI3,Marche,IT,Italy,2020,2,2,0.9716
+ITI4,Lazio,IT,Italy,2020,2,2,1.3457
+LT01,Sostinės regionas,LT,Lithuania,2020,1,1,2.1438
+LT02,Vidurio ir vakarų Lietuvos regionas,LT,Lithuania,2020,2,2,1.8007
+LU00,Luxembourg,LU,Luxembourg,2020,1,1,2.3214
+LV00,Latvija,LV,Latvia,2020,2,2,1.8978
+MT00,Malta,MT,Malta,2020,6,4,2.8298
+NL11,Groningen,NL,Netherlands,2020,3,5,1.5805
+NL12,Friesland (NL),NL,Netherlands,2020,3,5,1.2374
+NL13,Drenthe,NL,Netherlands,2020,3,5,1.2072
+NL21,Overijssel,NL,Netherlands,2020,3,5,1.7585
+NL22,Gelderland,NL,Netherlands,2020,3,5,2.1205
+NL23,Flevoland,NL,Netherlands,2020,3,5,2.6955
+NL31,Utrecht (NUTS 2021),NL,Netherlands,2020,3,5,1.9669
+NL32,Noord-Holland,NL,Netherlands,2020,3,5,1.6961
+NL33,Zuid-Holland (NUTS 2021),NL,Netherlands,2020,3,5,2.6297
+NL34,Zeeland,NL,Netherlands,2020,3,5,2.1561
+NL41,Noord-Brabant,NL,Netherlands,2020,3,5,3.1532
+NL42,Limburg (NL),NL,Netherlands,2020,3,5,2.9408
+PL21,Małopolskie,PL,Poland,2020,2,2,1.2529
+PL22,Śląskie,PL,Poland,2020,2,2,1.1338
+PL41,Wielkopolskie,PL,Poland,2020,2,2,1.3988
+PL42,Zachodniopomorskie,PL,Poland,2020,2,2,1.4086
+PL43,Lubuskie,PL,Poland,2020,1,2,1.3575
+PL51,Dolnośląskie,PL,Poland,2020,2,2,1.0662
+PL52,Opolskie,PL,Poland,2020,2,2,1.2054
+PL61,Kujawsko-pomorskie,PL,Poland,2020,2,2,0.5024
+PL62,Warmińsko-mazurskie,PL,Poland,2020,2,2,0.8896
+PL63,Pomorskie,PL,Poland,2020,2,2,0.7839
+PL71,Łódzkie,PL,Poland,2020,2,2,0.7128
+PL72,Świętokrzyskie,PL,Poland,2020,2,2,0.9734
+PL81,Lubelskie,PL,Poland,2020,2,2,1.0083
+PL82,Podkarpackie,PL,Poland,2020,2,2,1.4199
+PL84,Podlaskie,PL,Poland,2020,2,2,0.6166
+PL91,Warszawski stołeczny,PL,Poland,2020,2,4,1.6834
+PL92,Mazowiecki regionalny,PL,Poland,2020,2,2,1.335
+PT11,Norte,PT,Portugal,2020,2,2,0.7925
+PT15,Algarve,PT,Portugal,2020,6,4,1.7285
+PT16,Centro (PT) (NUTS 2021),PT,Portugal,2020,2,2,1.3614
+PT17,Área Metropolitana de Lisboa (NUTS 2021),PT,Portugal,2020,6,4,1.4459
+PT18,Alentejo (NUTS 2021),PT,Portugal,2020,2,2,2.1516
+PT20,Região Autónoma dos Açores,PT,Portugal,2020,6,4,1.6724
+PT30,Região Autónoma da Madeira,PT,Portugal,2020,6,4,3.8043
+RO11,Nord-Vest,RO,Romania,2020,2,2,2.0354
+RO12,Centru,RO,Romania,2020,2,2,1.7951
+RO21,Nord-Est,RO,Romania,2020,2,2,2.2286
+RO22,Sud-Est,RO,Romania,2020,2,2,1.8514
+RO31,Sud-Muntenia,RO,Romania,2020,2,2,2.2161
+RO32,Bucureşti-Ilfov,RO,Romania,2020,6,4,2.9567
+RO41,Sud-Vest Oltenia,RO,Romania,2020,2,2,2.1524
+RO42,Vest,RO,Romania,2020,2,2,1.4938
+SE11,Stockholm,SE,Sweden,2020,1,3,1.8596
+SE12,Östra Mellansverige,SE,Sweden,2020,1,1,1.1319
+SE21,Småland med öarna,SE,Sweden,2020,1,1,0.9732
+SE22,Sydsverige,SE,Sweden,2020,1,1,1.2548
+SE23,Västsverige,SE,Sweden,2020,1,1,1.1764
+SE31,Norra Mellansverige,SE,Sweden,2020,1,4,0.7234
+SE32,Mellersta Norrland,SE,Sweden,2020,1,3,1.5803
+SE33,Övre Norrland,SE,Sweden,2020,1,3,1.3838
+SI03,Vzhodna Slovenija,SI,Slovenia,2020,2,2,1.2505
+SI04,Zahodna Slovenija,SI,Slovenia,2020,6,4,1.4669
+SK01,Bratislavský kraj,SK,Slovakia,2020,1,3,2.2998
+SK02,Západné Slovensko,SK,Slovakia,2020,1,1,1.4196
+SK03,Stredné Slovensko,SK,Slovakia,2020,1,1,1.1552
+SK04,Východné Slovensko,SK,Slovakia,2020,1,1,1.5023

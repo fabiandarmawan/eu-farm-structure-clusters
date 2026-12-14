@@ -1,0 +1,32 @@
+2026-12-14 01:14:11	download.discover_regions	400 geo codes returned, 299 kept as EU-27 NUTS 2 regions
+2026-12-14 01:14:11	download.reuse_raw	ef_m_farmleg_main_indicators_2026-12-14.json: 5493 records reused
+2026-12-14 01:14:12	download.reuse_raw	ef_m_farmleg_legal_form_2026-12-14.json: 2845 records reused
+2026-12-14 01:14:12	download.reuse_raw	ef_m_farmleg_size_class_2026-12-14.json: 1102 records reused
+2026-12-14 01:14:12	download.complete	9440 rows written to farm_structure_raw_v1.csv for 299 regions
+2026-12-14 01:14:12	clean.pivot	9440 observations -> 1104 region-year rows
+2026-12-14 01:14:12	clean.legal_form_consistency	57 region-year rows comparable; 57 match the total within 1 percent (100.0 percent); median relative deviation 0.0000
+2026-12-14 01:14:12	clean.region_filter	977 rows kept; 3 rows dropped as country placeholders; 124 rows dropped as superseded NUTS versions
+2026-12-14 01:14:12	clean.quality_summary	raw observations: 9440 (legal_form=2845, main_indicators=5493, size_class=1102); cleaned rows: 977; rows with flags: 0; rows per year: 2010=188, 2013=187, 2016=198, 2020=240, 2023=164
+2026-12-14 01:14:12	change_log	Stage 3 - download and cleaning
+2026-12-14 01:14:12	change_log	Stage 4 - feature construction
+2026-12-14 01:14:12	features.build	239 regions, 8 features, year 2020
+2026-12-14 01:14:16	change_log	Stage 5 - clustering
+2026-12-14 01:14:16	cluster.run	k=6, silhouette=0.2985, ARI=0.6206, n=239
+2026-12-14 01:14:16	change_log	Stage 6 - Power BI export
+2026-12-14 01:14:16	export.run	977 rows, 23 columns
+2026-12-14 01:17:07	download.discover_regions	400 geo codes returned, 299 kept as EU-27 NUTS 2 regions
+2026-12-14 01:17:07	download.reuse_raw	ef_m_farmleg_main_indicators_2026-12-14.json: 5493 records reused
+2026-12-14 01:17:07	download.reuse_raw	ef_m_farmleg_legal_form_2026-12-14.json: 2845 records reused
+2026-12-14 01:17:08	download.reuse_raw	ef_m_farmleg_size_class_2026-12-14.json: 1102 records reused
+2026-12-14 01:17:08	download.complete	9440 rows written to farm_structure_raw_v1.csv for 299 regions
+2026-12-14 01:17:08	clean.pivot	9440 observations -> 1104 region-year rows
+2026-12-14 01:17:08	clean.legal_form_consistency	57 region-year rows comparable; 57 match the total within 1 percent (100.0 percent); median relative deviation 0.0000
+2026-12-14 01:17:08	clean.region_filter	977 rows kept; 3 rows dropped as country placeholders; 124 rows dropped as superseded NUTS versions
+2026-12-14 01:17:08	clean.quality_summary	raw observations: 9440 (legal_form=2845, main_indicators=5493, size_class=1102); cleaned rows: 977; rows with flags: 0; rows per year: 2010=188, 2013=187, 2016=198, 2020=240, 2023=164
+2026-12-14 01:17:08	change_log	Stage 3 - download and cleaning
+2026-12-14 01:17:08	change_log	Stage 4 - feature construction
+2026-12-14 01:17:08	features.build	239 regions, 8 features, year 2020
+2026-12-14 01:17:11	change_log	Stage 5 - clustering
+2026-12-14 01:17:11	cluster.run	k=6, silhouette=0.2985, ARI=0.6206, n=239
+2026-12-14 01:17:11	change_log	Stage 6 - Power BI export
+2026-12-14 01:17:11	export.run	977 rows, 23 columns
